@@ -1,3 +1,17 @@
 Problema original: https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=3&page=show_problem&problem=87
 
-During the power crisis in New Zealand this winter (caused by a shortage of rain and hence low levelsin the hydro dams), a contingency scheme was developed to turn off the power to areas of the countryin a systematic, totally fair, manner. The country was divided up intoNregions (Auckland was regionnumber 1, and Wellington number 13). A number,m, would be picked ‘at random’, and the power wouldfirst be turned off in region 1 (clearly the fairest starting point) and then in every m’th region after that,wrapping around to 1 afterN, and ignoring regions already turned off. For example, ifN= 17andm= 5, power would be turned off to the regions in the order:1,6,11,16,5,12,2,9,17,10,4,15,14,3,8,13,7.The problem is that it is clearly fairest to turn off Wellington last (after all, that is where theElectricity headquarters are), so for a givenN, the ‘random’ numbermneeds to be carefully chosen sothat region 13 is the last region selected.Write a program that will read in the number of regions and then determine the smallest numbermthat will ensure that Wellington (region 13) can function while the rest of the country is blacked out
+Durante la crisis energética de Nueva Zelanda (causada por una escases de lluvias), un plan de contigencia fue desarrollado para cortar la energía en el país de una manera sistemática y justa. 
+
+El país fue dividido en N regiones (Auckland fue la región 1 y Wellington la 13).
+
+Un número, `m` es elegido al azar.
+La energía se cortará primero en la región 1 (el punto de inicio más justo) y luego en la m-ava región que le siga, envolviendo por sobre el 1 después de N, ignorando las regiones que ya han sido cortadas.
+
+Por ejemplo si `N=17`y `m=5`la energía se cortará en las regiones en el siguiente orden:
+
+`1,6,11,16,5,12,2,9,17,10,4,15,14,3,8,13,7`
+
+El problema es que claramente es lo más justo cortar a Wellington al final (el cuartel central está ahí), así que, para un `N` dado, el número al azar debe ser elegido cuidadosamente para que la región 13 sea siempre la última región seleccionada.
+
+Escribe un programa que lea la cantidad de regiones y determine el número `m` menor que asegure que Wellington (la región 13) pueda funcionar mientras hasta que se corte la energía al resto del país.
+
