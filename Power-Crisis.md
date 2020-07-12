@@ -15,3 +15,21 @@ El problema es que claramente es lo más justo cortar a Wellington al final (el 
 
 Escribe un programa que lea la cantidad de regiones y determine el número `m` menor que asegure que Wellington (la región 13) pueda funcionar mientras hasta que se corte la energía al resto del país.
 
+
+## Input 
+
+El input consistirá en una serie de líneas, cada linea contiene el número de regiones `13 < N < 100`. El archivo terminará con una línea consistiendo de un único 0.
+
+## Output 
+
+El output consistirá en una serie de líneas, una para cada línea de input.
+Cada línea tendrá el número `m` según el esquema anterior.
+
+## Ejemplo de input
+17
+0
+
+## Ejemplo de output
+7
+
+
