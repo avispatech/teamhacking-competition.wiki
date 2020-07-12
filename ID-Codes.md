@@ -30,3 +30,5 @@ Output will consist of one line for each code read containing the successor code
 
     ababac
     No  Successor
+
+Tiempo límite: 3 segundos
