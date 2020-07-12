@@ -26,10 +26,12 @@ El output consistirá en una serie de líneas, una para cada línea de input.
 Cada línea tendrá el número `m` según el esquema anterior.
 
 ## Ejemplo de input
-17
-0
+
+    17
+    0
 
 ## Ejemplo de output
-7
+
+    7
 
 
